@@ -1,4 +1,4 @@
-/*! HTTP Audit embed: <script src="https://httpaudit.com/embed.js" data-host="example.com" data-theme="light" async></script> */
+/*! HTTP Audit embed: <script src="https://httpaudit.vercel.app/embed.js" data-host="example.com" data-theme="light" async></script> */
 (function () {
   var s = document.currentScript;
   if (!s) return;

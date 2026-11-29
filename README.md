@@ -2,6 +2,8 @@
 
 The website for HTTP Audit ([httpaudit](https://github.com/ckgiri/httpaudit)): check any site's security headers, CSP, HSTS, cookies, CORS, TLS and DNS in the browser, get config you can paste for your stack, and add a grade badge to your README.
 
+**Live: [httpaudit.vercel.app](https://httpaudit.vercel.app)** · try a report: [github.com](https://httpaudit.vercel.app/r/github.com)
+
 It runs the same checks as `npx httpaudit yoursite.com`, using the published npm package.
 
 ## Pages and endpoints
@@ -25,7 +27,7 @@ It runs the same checks as `npx httpaudit yoursite.com`, using the published npm
 Results are cached for 10 minutes per domain; "Check again" on a report skips the cache. Badges are cached by the CDN for a day.
 
 ```md
-[![httpaudit](https://httpaudit.com/badge/yoursite.com)](https://httpaudit.com/r/yoursite.com)
+[![httpaudit](https://httpaudit.vercel.app/badge/yoursite.com)](https://httpaudit.vercel.app/r/yoursite.com)
 ```
 
 ## Deploy
@@ -39,7 +41,7 @@ For alerts:
 - `CRON_SECRET`: any long random string. Vercel sends it to the daily job (`vercel.json` runs `/api/cron/alerts` at 06:00 UTC), and the job refuses to run without it.
 - Email (optional): create a free [Resend](https://resend.com) account, verify your domain, then set `RESEND_API_KEY` and `ALERT_FROM_EMAIL` (e.g. `httpaudit <alerts@yourdomain.com>`). Without them, only webhook alerts are offered.
 
-Optionally set `NEXT_PUBLIC_SITE_URL` (e.g. `https://httpaudit.com`) so badge links use your domain; otherwise the request's host is used.
+Optionally set `NEXT_PUBLIC_SITE_URL` (e.g. `https://httpaudit.vercel.app`) so badge links use your domain; otherwise the request's host is used.
 
 What's stored per scan: domain, grade, score, pass/fail/warning counts and time. Visitors can untick "Show in public scan history", and unreachable sites are never listed.
 
