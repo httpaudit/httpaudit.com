@@ -105,13 +105,13 @@ export default function PrivacyPage() {
 
       <h2>Removing a site from the history</h2>
       <p>
-        If you own a domain and want it taken out of the public history, <a href="https://github.com/ckgiri/httpaudit-web/issues">open an issue</a> and
+        If you own a domain and want it taken out of the public history, <a href="https://github.com/httpaudit/httpaudit.com/issues">open an issue</a> and
         we&apos;ll remove it.
       </p>
 
       <h2>Open source</h2>
       <p>
-        Everything above can be checked in the <a href="https://github.com/ckgiri/httpaudit-web">source code</a>. If this page and the code ever
+        Everything above can be checked in the <a href="https://github.com/httpaudit/httpaudit.com">source code</a>. If this page and the code ever
         disagree, that&apos;s a bug: please report it.
       </p>
     </article>

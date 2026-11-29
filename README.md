@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://httpaudit.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/logo-dark.svg">
-      <img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/logo.svg" alt="HTTP Audit" width="300">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/httpaudit/httpaudit.com/main/docs/logo-dark.svg">
+      <img src="https://raw.githubusercontent.com/httpaudit/httpaudit.com/main/docs/logo.svg" alt="HTTP Audit" width="300">
     </picture>
   </a>
 </p>
 
-# httpaudit-web
+# httpaudit.com
 
 The website for HTTP Audit ([httpaudit](https://github.com/httpaudit/httpaudit)): check any site's security headers, CSP, HSTS, cookies, CORS, TLS and DNS in the browser, get config you can paste for your stack, and add a grade badge to your README.
 
@@ -16,8 +16,8 @@ The website for HTTP Audit ([httpaudit](https://github.com/httpaudit/httpaudit))
 <p align="center">
   <a href="https://httpaudit.vercel.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/home-dark.png">
-      <img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/home.png" alt="HTTP Audit home page: a scan box with example sites, and lists of recent scans and top scores" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/httpaudit/httpaudit.com/main/docs/home-dark.png">
+      <img src="https://raw.githubusercontent.com/httpaudit/httpaudit.com/main/docs/home.png" alt="HTTP Audit home page: a scan box with example sites, and lists of recent scans and top scores" width="100%">
     </picture>
   </a>
 </p>
@@ -25,8 +25,8 @@ The website for HTTP Audit ([httpaudit](https://github.com/httpaudit/httpaudit))
 <p align="center">
   <a href="https://httpaudit.vercel.app/r/github.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/report-dark.png">
-      <img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/report.png" alt="HTTP Audit report for github.com: grade A+, score 115, 17 passed, 0 failed, 2 warnings, with a card for each check area" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/httpaudit/httpaudit.com/main/docs/report-dark.png">
+      <img src="https://raw.githubusercontent.com/httpaudit/httpaudit.com/main/docs/report.png" alt="HTTP Audit report for github.com: grade A+, score 115, 17 passed, 0 failed, 2 warnings, with a card for each check area" width="100%">
     </picture>
   </a>
 </p>
@@ -59,7 +59,7 @@ Results are cached for 10 minutes per domain; "Check again" on a report skips th
 
 ## Deploy
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ckgiri/httpaudit-web)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/httpaudit/httpaudit.com)
 
 For public scan history, add **Upstash Redis** from the Vercel Marketplace (Storage → Upstash → Redis, free tier is plenty). It sets `KV_REST_API_URL` and `KV_REST_API_TOKEN`, which the app picks up automatically. Without it, history is kept in memory and resets on every deploy.
 

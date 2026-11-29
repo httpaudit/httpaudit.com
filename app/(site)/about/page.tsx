@@ -114,7 +114,7 @@ export default function AboutPage() {
           <a href="https://github.com/httpaudit/httpaudit">httpaudit/httpaudit</a>: the checks, CLI and GitHub Action
         </li>
         <li>
-          <a href="https://github.com/ckgiri/httpaudit-web">ckgiri/httpaudit-web</a>: this website
+          <a href="https://github.com/httpaudit/httpaudit.com">httpaudit/httpaudit.com</a>: this website
         </li>
       </ul>
     </article>
