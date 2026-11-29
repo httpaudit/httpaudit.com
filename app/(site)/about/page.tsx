@@ -104,14 +104,14 @@ export default function AboutPage() {
         </p>
         <p className="learn-links">
           <a href="https://github.com/ckgiri">GitHub: @ckgiri</a>
-          <a href="https://github.com/ckgiri/httpaudit/issues">Report a bug or ask for a check</a>
+          <a href="https://github.com/httpaudit/httpaudit/issues">Report a bug or ask for a check</a>
         </p>
       </div>
 
       <h2>Source code</h2>
       <ul>
         <li>
-          <a href="https://github.com/ckgiri/httpaudit">ckgiri/httpaudit</a>: the checks, CLI and GitHub Action
+          <a href="https://github.com/httpaudit/httpaudit">httpaudit/httpaudit</a>: the checks, CLI and GitHub Action
         </li>
         <li>
           <a href="https://github.com/ckgiri/httpaudit-web">ckgiri/httpaudit-web</a>: this website

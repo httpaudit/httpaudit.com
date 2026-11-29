@@ -9,7 +9,7 @@
 
 # httpaudit-web
 
-The website for HTTP Audit ([httpaudit](https://github.com/ckgiri/httpaudit)): check any site's security headers, CSP, HSTS, cookies, CORS, TLS and DNS in the browser, get config you can paste for your stack, and add a grade badge to your README.
+The website for HTTP Audit ([httpaudit](https://github.com/httpaudit/httpaudit)): check any site's security headers, CSP, HSTS, cookies, CORS, TLS and DNS in the browser, get config you can paste for your stack, and add a grade badge to your README.
 
 **Live: [httpaudit.vercel.app](https://httpaudit.vercel.app)** · try a report: [github.com](https://httpaudit.vercel.app/r/github.com)
 

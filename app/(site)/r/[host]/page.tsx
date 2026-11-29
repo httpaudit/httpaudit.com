@@ -392,7 +392,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
             </pre>
           </div>
           <p className="small">
-            Or use the <a href="https://github.com/ckgiri/httpaudit#github-action">GitHub Action</a>, which comments on pull requests and fails when
+            Or use the <a href="https://github.com/httpaudit/httpaudit#github-action">GitHub Action</a>, which comments on pull requests and fails when
             security regresses.
           </p>
         </div>

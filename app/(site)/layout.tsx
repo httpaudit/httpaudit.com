@@ -46,14 +46,14 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
             <div>
               <h2>Learn</h2>
               <Link href="/learn">Security terms explained</Link>
-              <a href="https://github.com/ckgiri/httpaudit#readme">CLI docs</a>
+              <a href="https://github.com/httpaudit/httpaudit#readme">CLI docs</a>
               <a href="https://github.com/marketplace/actions/httpaudit">GitHub Action</a>
             </div>
             <div>
               <h2>Project</h2>
               <Link href="/about">About</Link>
               <Link href="/privacy">Privacy</Link>
-              <a href="https://github.com/ckgiri/httpaudit">GitHub</a>
+              <a href="https://github.com/httpaudit/httpaudit">GitHub</a>
               <a href="https://www.npmjs.com/package/httpaudit">npm</a>
             </div>
           </nav>

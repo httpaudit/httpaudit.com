@@ -17,7 +17,7 @@ const AREAS = [
   ["Page content", "Mixed content, forms that post to http://, and third-party scripts without integrity hashes", "M6 3h9l3 3v15H6zM9 10h6M9 14h6M9 18h3"],
 ] as const;
 
-const ACTION = `- uses: ckgiri/httpaudit@v1
+const ACTION = `- uses: httpaudit/httpaudit@v1
   with:
     url: https://yoursite.com
     fail-under: B`;

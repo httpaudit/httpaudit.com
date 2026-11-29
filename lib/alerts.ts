@@ -173,7 +173,7 @@ async function postWebhook(sub: Subscription, text: string, data: Record<string,
   try {
     const res = await safeFetch(sub.target, {
       method: "POST",
-      headers: { "content-type": "application/json", "user-agent": "httpaudit-alerts (+https://github.com/ckgiri/httpaudit)" },
+      headers: { "content-type": "application/json", "user-agent": "httpaudit-alerts (+https://github.com/httpaudit/httpaudit)" },
       body: JSON.stringify(body),
       redirect: "manual",
       signal: AbortSignal.timeout(8000),
