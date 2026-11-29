@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://httpaudit.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/logo-dark.svg">
+      <img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/logo.svg" alt="HTTP Audit" width="300">
+    </picture>
+  </a>
+</p>
+
 # httpaudit-web
 
 The website for HTTP Audit ([httpaudit](https://github.com/ckgiri/httpaudit)): check any site's security headers, CSP, HSTS, cookies, CORS, TLS and DNS in the browser, get config you can paste for your stack, and add a grade badge to your README.
