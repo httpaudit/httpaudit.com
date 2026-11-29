@@ -5,11 +5,21 @@ The website for HTTP Audit ([httpaudit](https://github.com/ckgiri/httpaudit)): c
 **Live: [httpaudit.vercel.app](https://httpaudit.vercel.app)** · try a report: [github.com](https://httpaudit.vercel.app/r/github.com)
 
 <p align="center">
-  <a href="https://httpaudit.vercel.app"><img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/home.png" alt="HTTP Audit home page: a scan box with example sites, and lists of recent scans and top scores" width="100%"></a>
+  <a href="https://httpaudit.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/home-dark.png">
+      <img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/home.png" alt="HTTP Audit home page: a scan box with example sites, and lists of recent scans and top scores" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://httpaudit.vercel.app/r/github.com"><img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/report.png" alt="HTTP Audit report for github.com: grade A+, score 115, 17 passed, 0 failed, 2 warnings, with a card for each check area" width="100%"></a>
+  <a href="https://httpaudit.vercel.app/r/github.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/report-dark.png">
+      <img src="https://raw.githubusercontent.com/ckgiri/httpaudit-web/main/docs/report.png" alt="HTTP Audit report for github.com: grade A+, score 115, 17 passed, 0 failed, 2 warnings, with a card for each check area" width="100%">
+    </picture>
+  </a>
 </p>
 
 It runs the same checks as `npx httpaudit yoursite.com`, using the published npm package.
