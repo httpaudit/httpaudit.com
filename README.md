@@ -1,6 +1,6 @@
 # httpaudit-web
 
-The website for [httpaudit](https://github.com/ckgiri/httpaudit): check any site's security headers, CSP, HSTS, cookies, CORS and TLS in the browser, get config you can paste for your stack, and add a grade badge to your README.
+The website for HTTP Audit ([httpaudit](https://github.com/ckgiri/httpaudit)): check any site's security headers, CSP, HSTS, cookies, CORS, TLS and DNS in the browser, get config you can paste for your stack, and add a grade badge to your README.
 
 It runs the same checks as `npx httpaudit yoursite.com`, using the published npm package.
 

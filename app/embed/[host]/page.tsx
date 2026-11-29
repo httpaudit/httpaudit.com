@@ -41,7 +41,7 @@ export default async function Embed({ params, searchParams }: Props) {
             <span className="embed-sub">
               {result.checks.filter((c) => c.status === "pass").length} of {result.checks.length} checks passed · {timeAgo(result.checkedAt)}
             </span>
-            <span className="embed-brand">Verified by httpaudit ↗</span>
+            <span className="embed-brand">Verified by HTTP Audit ↗</span>
           </div>
         </a>
       )}

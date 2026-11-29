@@ -10,15 +10,22 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
               <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="currentColor" />
               <path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="var(--bg)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            httpaudit
+            HTTP Audit
           </Link>
           <nav>
+            <Link href="/#scan" className="nav-cta">
+              Scan a site
+            </Link>
             <Link href="/history">History</Link>
-            <Link href="/learn">Learn</Link>
+            <Link href="/learn" className="hide-xxs">
+              Learn
+            </Link>
             <Link href="/developers" className="hide-sm">
               API
             </Link>
-            <Link href="/about">About</Link>
+            <Link href="/about" className="hide-xs">
+              About
+            </Link>
           </nav>
         </div>
       </header>
@@ -26,7 +33,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
       <footer className="foot">
         <div className="wrap foot-inner">
           <p>
-            <strong>httpaudit</strong> is open source (MIT). The same checks run in your terminal with <code>npx httpaudit yoursite.com</code> and in CI with
+            <strong>HTTP Audit</strong> is open source (MIT). The same checks run in your terminal with <code>npx httpaudit yoursite.com</code> and in CI with
             the <a href="https://github.com/marketplace/actions/httpaudit">GitHub Action</a>.
           </p>
           <nav className="foot-cols" aria-label="Footer">

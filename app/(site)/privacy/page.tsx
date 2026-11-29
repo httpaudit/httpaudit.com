@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "What httpaudit stores (very little), for how long, and who processes it. No cookies, no analytics.",
+  description: "What HTTP Audit stores (very little), for how long, and who processes it. No cookies, no analytics.",
 };
 
 const UPDATED = "2026-11-29";

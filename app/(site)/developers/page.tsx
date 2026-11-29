@@ -124,13 +124,13 @@ console.log(result.grade, result.score);`}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/badge/github.com" alt="Example badge: security A+" height={20} /> An SVG that shows the current grade, cached for a day.
       </p>
-      <Code label="Markdown" code={`[![httpaudit](${origin}/badge/yoursite.com)](${origin}/r/yoursite.com)`} />
-      <Code label="HTML" code={`<a href="${origin}/r/yoursite.com"><img src="${origin}/badge/yoursite.com" alt="httpaudit security grade"></a>`} />
+      <Code label="Markdown" code={`[![HTTP Audit](${origin}/badge/yoursite.com)](${origin}/r/yoursite.com)`} />
+      <Code label="HTML" code={`<a href="${origin}/r/yoursite.com"><img src="${origin}/badge/yoursite.com" alt="HTTP Audit security grade"></a>`} />
 
       <h2 id="embed">Embed widget</h2>
       <p>A live grade card for a trust or security page. It links to the full report.</p>
       <div className="embed-preview">
-        <iframe src="/embed/github.com" title="Example: httpaudit grade card for github.com" width="380" height="150" loading="lazy" />
+        <iframe src="/embed/github.com" title="Example: HTTP Audit grade card for github.com" width="380" height="150" loading="lazy" />
       </div>
       <Code label="Script tag (recommended)" code={`<script src="${origin}/embed.js" data-host="yoursite.com" async></script>`} />
       <Code

@@ -116,7 +116,7 @@ export async function subscribe(host: string, kind: AlertKind, rawTarget: string
   const links = linksFor(sub, origin);
 
   if (kind === "webhook") {
-    const sent = await postWebhook(sub, `✅ httpaudit will post here if ${host}'s security grade drops. It's ${scan.grade} (score ${scan.score}) right now.`, {
+    const sent = await postWebhook(sub, `✅ HTTP Audit will post here if ${host}'s security grade drops. It's ${scan.grade} (score ${scan.score}) right now.`, {
       event: "subscribed",
       grade: scan.grade,
       score: scan.score,
@@ -130,7 +130,7 @@ export async function subscribe(host: string, kind: AlertKind, rawTarget: string
       text: `Confirm that you want an email when ${host}'s security grade drops:\n${links.confirm}\n\nIf you didn't ask for this, ignore this email.`,
       html: emailHtml({
         heading: `Confirm alerts for ${host}`,
-        paragraphs: [`httpaudit rescans ${host} every day. Confirm and you'll get an email if its security grade drops. It's ${scan.grade} right now.`],
+        paragraphs: [`HTTP Audit rescans ${host} every day. Confirm and you'll get an email if its security grade drops. It's ${scan.grade} right now.`],
         button: { text: "Confirm alerts", url: links.confirm },
         footer: "If you didn't ask for this, ignore this email and nothing will be sent.",
       }),

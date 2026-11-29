@@ -158,7 +158,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
   const fixes: Fix[] = result.recommendations.length
     ? STACKS.map((stack) => ({ stack, label: STACK_LABEL[stack], code: renderFix(stack, result.recommendations) }))
     : [];
-  const badgeMd = `[![httpaudit](${origin}/badge/${host})](${origin}/r/${host})`;
+  const badgeMd = `[![HTTP Audit](${origin}/badge/${host})](${origin}/r/${host})`;
   const reportUrl = `${origin}/r/${host}`;
   const embedScript = `<script src="${origin}/embed.js" data-host="${host}" async></script>`;
   const embedIframe = `<iframe src="${origin}/embed/${host}" title="Security grade for ${host}" width="380" height="150" style="border:0;max-width:100%" loading="lazy"></iframe>`;
@@ -214,7 +214,8 @@ export default async function ResultPage({ params, searchParams }: Props) {
               <span className="ov-text">
                 <span className="ov-title">{CATEGORY_LABEL[category]}</span>
                 <span className="ov-sub">
-                  {passed}/{checks.length} passed
+                  {passed}/{checks.filter((c) => c.status !== "info").length} passed
+                  {checks.some((c) => c.status === "info") && ` · ${checks.filter((c) => c.status === "info").length} optional`}
                 </span>
               </span>
             </a>
@@ -331,7 +332,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
         <p className="lead-sm">Put a live security grade on your trust or security page. It links to this report and updates daily.</p>
         <div className="embed-grid">
           <div className="embed-preview">
-            <iframe src={`/embed/${host}`} title={`httpaudit security grade for ${host}`} width="380" height="150" loading="lazy" />
+            <iframe src={`/embed/${host}`} title={`HTTP Audit security grade for ${host}`} width="380" height="150" loading="lazy" />
           </div>
           <div className="embed-codes">
             <div className="code-block">
@@ -366,7 +367,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
           <p>Show the grade in your README. It updates about once a day.</p>
           <div className="badge-row">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/badge/${host}`} alt={`httpaudit grade for ${host}`} height={20} />
+            <img src={`/badge/${host}`} alt={`HTTP Audit grade for ${host}`} height={20} />
           </div>
           <div className="code-block">
             <div className="code-head">

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "httpaudit checks a website's HTTPS, security headers, CSP, cookies, CORS and TLS in one scan, and gives you the config to fix it. Free and open source.",
+  description: "HTTP Audit checks a website's HTTPS, security headers, CSP, cookies, CORS and TLS in one scan, and gives you the config to fix it. Free and open source.",
 };
 
 const REPLACES = [
@@ -22,11 +22,11 @@ export default function AboutPage() {
       <h1>One scan instead of six tabs</h1>
       <p className="lead-sm">
         Checking a site&apos;s security used to mean opening six tools, each covering one piece, none telling you what to actually change.
-        httpaudit does it in one scan and ends with config you can paste.
+        HTTP Audit does it in one scan and ends with config you can paste.
       </p>
 
       <h2>What it does</h2>
-      <p>For any public website, httpaudit checks:</p>
+      <p>For any public website, HTTP Audit checks:</p>
       <ul className="tick-list">
         {REPLACES.map(([tool, what]) => (
           <li key={tool}>
@@ -100,7 +100,7 @@ export default function AboutPage() {
       <div className="card author">
         <p>
           Hi, I&apos;m CK, a technology leader with 15+ years of building and shipping web platforms. I kept running the same five checks on every
-          launch and wanted one tool that also told me what to change. httpaudit is that tool, open-sourced.
+          launch and wanted one tool that also told me what to change. HTTP Audit is that tool, open-sourced.
         </p>
         <p className="learn-links">
           <a href="https://github.com/ckgiri">GitHub: @ckgiri</a>

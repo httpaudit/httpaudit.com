@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Scan history",
-  description: "Recent public httpaudit scans and the best-scoring sites: security headers, CSP, HSTS, cookies, CORS and TLS grades.",
+  description: "Recent public HTTP Audit scans and the best-scoring sites: security headers, CSP, HSTS, cookies, CORS and TLS grades.",
 };
 
 type Props = { searchParams: Promise<{ sort?: string }> };

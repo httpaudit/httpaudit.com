@@ -1,4 +1,4 @@
-/*! httpaudit embed: <script src="https://httpaudit.com/embed.js" data-host="example.com" data-theme="light" async></script> */
+/*! HTTP Audit embed: <script src="https://httpaudit.com/embed.js" data-host="example.com" data-theme="light" async></script> */
 (function () {
   var s = document.currentScript;
   if (!s) return;
@@ -7,7 +7,7 @@
   var theme = s.getAttribute("data-theme");
   var f = document.createElement("iframe");
   f.src = new URL(s.src).origin + "/embed/" + encodeURIComponent(host) + (theme ? "?theme=" + encodeURIComponent(theme) : "");
-  f.title = "httpaudit security grade for " + host;
+  f.title = "HTTP Audit security grade for " + host;
   f.width = "380";
   f.height = "150";
   f.loading = "lazy";

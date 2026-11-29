@@ -14,6 +14,7 @@ const AREAS = [
   ["CORS", "Whether your site echoes back any Origin it's sent, with or without credentials", "M7 7h10v10H7zM3 12h4m10 0h4M12 3v4m0 10v4"],
   ["TLS", "Certificate trust and expiry, key strength, TLS 1.3, and whether retired TLS 1.0/1.1 are still accepted", "M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"],
   ["DNS & email", "CAA, DNSSEC, SPF, DMARC and MTA-STS, so nobody can spoof your domain or get a certificate for it", "M4 6h16v12H4zM4 7l8 6 8-6"],
+  ["Page content", "Mixed content, forms that post to http://, and third-party scripts without integrity hashes", "M6 3h9l3 3v15H6zM9 10h6M9 14h6M9 18h3"],
 ] as const;
 
 const ACTION = `- uses: ckgiri/httpaudit@v1
@@ -25,13 +26,13 @@ export default async function Home() {
   const [recent, top, total] = await Promise.all([recentScans(8), topScans(8), totalScans()]);
   return (
     <>
-      <section className="hero">
+      <section className="hero" id="scan">
         <p className="eyebrow">Free · open source · no sign-up</p>
         <h1>
           How secure is <span className="hl">your website</span>?
         </h1>
         <p className="lead">
-          One scan checks HTTPS, security headers, CSP, cookies, CORS and TLS, grades the site A+ to F, and gives you the exact config that fixes it.
+          One scan checks HTTPS, security headers, CSP, cookies, CORS, TLS and DNS, grades the site A+ to F, and gives you the exact config that fixes it.
         </p>
         <AuditForm />
         <p className="examples">
@@ -68,7 +69,7 @@ export default async function Home() {
 
       <section>
         <h2 className="section-title">What gets checked</h2>
-        <div className="grid">
+        <div className="grid grid-even">
           {AREAS.map(([title, text, icon]) => (
             <div key={title} className="card">
               <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" className="card-icon">
@@ -116,7 +117,7 @@ export default async function Home() {
         <details>
           <summary>Is it safe to scan any site?</summary>
           <p>
-            Yes. httpaudit makes a few ordinary requests: the page, its http:// version, <code>/.well-known/security.txt</code>, one request with a test
+            Yes. HTTP Audit makes a few ordinary requests: the page, its http:// version, <code>/.well-known/security.txt</code>, one request with a test
             Origin header, and a TLS handshake. It doesn&apos;t probe for vulnerabilities or send attack payloads.
           </p>
         </details>

@@ -1,5 +1,5 @@
 /**
- * Email through Resend's HTTP API. Needs RESEND_API_KEY and ALERT_FROM_EMAIL (e.g. "httpaudit <alerts@yourdomain.com>",
+ * Email through Resend's HTTP API. Needs RESEND_API_KEY and ALERT_FROM_EMAIL (e.g. "HTTP Audit <alerts@yourdomain.com>",
  * on a domain verified in Resend). In development without a key, emails are printed to the server log instead.
  */
 const apiKey = process.env.RESEND_API_KEY;
@@ -46,7 +46,7 @@ export function emailHtml(opts: { heading: string; paragraphs: string[]; list?: 
   const p = (s: string) => `<p style="margin:0 0 14px;font-size:15px;line-height:1.55;color:#334155">${escapeHtml(s)}</p>`;
   return `<!doctype html><html><body style="margin:0;padding:24px;background:#f3f6f9;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
 <div style="max-width:560px;margin:0 auto;background:#fff;border:1px solid #e3e8ef;border-radius:12px;padding:28px">
-<p style="margin:0 0 18px;font-weight:700;color:#0e9f6e">httpaudit</p>
+<p style="margin:0 0 18px;font-weight:700;color:#0e9f6e">HTTP Audit</p>
 <h1 style="margin:0 0 16px;font-size:20px;color:#0f172a">${escapeHtml(opts.heading)}</h1>
 ${opts.paragraphs.map(p).join("")}
 ${opts.list?.length ? `<ul style="margin:0 0 16px;padding-left:20px;color:#334155;font-size:15px;line-height:1.6">${opts.list.map((i) => `<li>${escapeHtml(i)}</li>`).join("")}</ul>` : ""}
