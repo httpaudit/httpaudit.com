@@ -173,7 +173,7 @@ console.log(result.grade, result.score);`}
       <h2 id="cli">CLI & CI</h2>
       <Code label="Terminal" code="npx httpaudit yoursite.com --fix nextjs --fail-under B" />
       <p>
-        For CI, the <a href="https://github.com/marketplace/actions/httpaudit">GitHub Action</a> fails builds on low grades or regressions, comments on pull
+        For CI, the <a href="https://github.com/marketplace/actions/http-audit">GitHub Action</a> fails builds on low grades or regressions, comments on pull
         requests and uploads SARIF. Full options are in the <a href="https://github.com/httpaudit/httpaudit#readme">README</a>.
       </p>
     </article>

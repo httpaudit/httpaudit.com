@@ -34,7 +34,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
         <div className="wrap foot-inner">
           <p>
             <strong>HTTP Audit</strong> is open source (MIT). The same checks run in your terminal with <code>npx httpaudit yoursite.com</code> and in CI with
-            the <a href="https://github.com/marketplace/actions/httpaudit">GitHub Action</a>.
+            the <a href="https://github.com/marketplace/actions/http-audit">GitHub Action</a>.
           </p>
           <nav className="foot-cols" aria-label="Footer">
             <div>
@@ -47,7 +47,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
               <h2>Learn</h2>
               <Link href="/learn">Security terms explained</Link>
               <a href="https://github.com/httpaudit/httpaudit#readme">CLI docs</a>
-              <a href="https://github.com/marketplace/actions/httpaudit">GitHub Action</a>
+              <a href="https://github.com/marketplace/actions/http-audit">GitHub Action</a>
             </div>
             <div>
               <h2>Project</h2>

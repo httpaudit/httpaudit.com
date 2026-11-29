@@ -51,7 +51,7 @@ export default function AboutPage() {
             <code>npx httpaudit yoursite.com</code>. No install, no account.
           </p>
         </a>
-        <a className="card link-card" href="https://github.com/marketplace/actions/httpaudit">
+        <a className="card link-card" href="https://github.com/marketplace/actions/http-audit">
           <h3>GitHub Action</h3>
           <p>Fails the build when the grade drops, comments on pull requests, reports to the Security tab.</p>
         </a>
